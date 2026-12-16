@@ -12,6 +12,7 @@ const links = [
   { label: 'Library', href: '/library/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'About', href: '/about/' },
+  { label: 'SafeGuard', href: 'https://safeguard.safetystudio.net/login' },
 ]
 
 export default function Nav() {
