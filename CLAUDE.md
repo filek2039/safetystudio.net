@@ -138,7 +138,7 @@ Hash-tab router kaldırıldı — her bölüm kendi statik rotasında yaşar (SE
 | `/blog/` | Blog index + makaleler |
 | `/privacy/` | Gizlilik politikası |
 
-Nav linkleri: **Services · Free Tools · Library · Blog · About · Get in Touch**
+Nav linkleri: **Services · Free Tools · Library · Blog · About · SafeGuard (harici: `safeguard.safetystudio.net`) · Get in Touch**
 
 Eski `/#services` tarzı hash linkleri `components/LegacyHashRedirect.tsx` (yalnızca ana sayfada render edilir) yeni rotalara yönlendirir. Yeni bir sayfa eklerken: `app/[slug]/page.tsx` oluştur (metadata + canonical ile), `Nav.tsx` ve `Footer.tsx` link dizilerini ve `app/sitemap.ts`'i güncelle.
 

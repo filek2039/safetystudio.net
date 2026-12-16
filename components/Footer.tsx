@@ -6,6 +6,7 @@ const quickLinks = [
   { label: 'Free Tools', href: '/tools/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'About', href: '/about/' },
+  { label: 'SafeGuard', href: 'https://safeguard.safetystudio.net/login' },
   { label: 'Contact', href: '/about/#contact' },
 ]
 
