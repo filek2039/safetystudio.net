@@ -56,7 +56,7 @@ export default function Nav() {
       </Link>
 
       {/* Desktop nav */}
-      <div className="hidden md:flex items-center gap-4 lg:gap-8">
+      <div className="hidden lg:flex items-center gap-8">
         {links.map((l) => (
           <a
             key={l.href}
@@ -81,7 +81,7 @@ export default function Nav() {
       </div>
 
       {/* Mobile: theme toggle + hamburger */}
-      <div className="md:hidden flex items-center gap-2">
+      <div className="lg:hidden flex items-center gap-2">
         <ThemeToggle />
         <button
           ref={hamburgerRef}
@@ -111,7 +111,7 @@ export default function Nav() {
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: "circOut" }}
-            className="absolute left-0 right-0 top-full max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-b border-line bg-paper md:hidden"
+            className="absolute left-0 right-0 top-full max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-b border-line bg-paper lg:hidden"
           >
             <div className="flex flex-col px-6 py-4 gap-4">
               {links.map((l) => (
